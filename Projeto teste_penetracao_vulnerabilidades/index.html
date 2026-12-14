@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Detector de Vulnerabilidades</title>
+    <!-- Liga a página ao arquivo de visual (CSS) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Simulador de Pentest</h1>
+    <p>Digite um texto normal ou um comando de teste para ver o que o sistema identifica.</p>
+
+    <!-- Campo onde o aluno digita o teste manualmente -->
+    <input type="text" id="campoEntrada" placeholder="Digite aqui (ex: maria ou ' OR '1'='1)">
+
+    <!-- Botão que chama a função testarVulnerabilidade() no script.js -->
+    <button onclick="testarVulnerabilidade()">Testar</button>
+
+    <!-- Espaço vazio onde o JavaScript vai escrever o resultado -->
+    <div id="resultado"></div>
+
+    <!-- Liga a página ao arquivo de lógica (JavaScript) -->
+    <script src="script.js"></script>
+</body>
+</html>
